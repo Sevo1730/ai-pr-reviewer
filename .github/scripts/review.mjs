@@ -1,6 +1,6 @@
 // AI PR Reviewer — Nemotron 3 Ultra (OpenRouter) ашиглан PR-ийг review хийнэ
 const { GITHUB_TOKEN, OPENROUTER_API_KEY, PR_NUMBER, REPO } = process.env;
-const MODEL = process.env.MODEL || "nvidia/nemotron-3-ultra-550b-a55b";
+const MODEL = process.env.MODEL || "nvidia/nemotron-3-ultra-550b-a55b:free";
 const MAX_DIFF_CHARS = 200_000; // ~50k token, зардлаа хянах
 
 if (!GITHUB_TOKEN || !OPENROUTER_API_KEY || !PR_NUMBER || !REPO) {
